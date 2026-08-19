@@ -4,7 +4,7 @@
 
 This repo is a single, self-contained **Java console Address Book** app (Chinese CLI). Source lives in `src/com/company/` (`Main.java` entry point, `Contact.java`, `ContactList.java`). There are no build tools, no dependencies, no tests, and no external services — only a JDK is required (Java 21 is preinstalled; the code targets the Java 8+ standard library).
 
-Because there is nothing to install, the environment `install` step just compiles the sources (do not add package-manager or network steps to it). The compiled `out/` directory is git-ignored and is not carried across a fresh boot, so the environment `start` step recompiles on every boot to keep `out/` ready to run.
+Because there is nothing to install, the environment `install` step just compiles the sources; do not add package-manager or network steps to it. The compiled `out/` directory is git-ignored and is not carried across a fresh boot, so run the Build command below once after booting before running the app.
 
 ### Build
 
